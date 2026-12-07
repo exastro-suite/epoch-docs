@@ -8,6 +8,14 @@ homeURL: /docs
 <!doctype html>
 <html>
     <head>
+<meta name="robots" content="noindex">
+{% if page.lang == "ja" %}
+<meta name="description" content="このページは過去バージョンのアーカイブです。Exastroの最新バージョンはこちら: https://ita.exastro.org/">
+<meta property="og:description" content="このページは過去バージョンのアーカイブです。Exastroの最新バージョンはこちら: https://ita.exastro.org/">
+{% else %}
+<meta name="description" content="This page is an archive of a past version. The latest version of Exastro is available at https://ita.exastro.org/">
+<meta property="og:description" content="This page is an archive of a past version. The latest version of Exastro is available at https://ita.exastro.org/">
+{% endif %}
 
 <!-- Global site tag (gtag.js) - Google Analytics -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=UA-144561796-1"></script>
@@ -44,13 +52,11 @@ homeURL: /docs
         <link rel="apple-touch-icon" sizes="180x180" href="{{ layout.root }}{{ layout.suiteURL }}/apple-touch-icon.png">
         
         <meta name="keywords" content="Exastro,Exastro Suite,OSS,Exastro EPOCH,EPOCH,{{ category }}">
-        {% if page.description %}<meta name="description" content="{{ page.description }}">{% endif %}
         <meta name="thumbnail" content="{{ layout.root }}{{ layout.suiteURL }}/asset/img/epoch_thumbnail.jpg" />
 
         <meta property="og:url" content="{{ layout.root }}{{ layout.suiteURL }}{{ page.url }}">
         <meta property="og:type" content="article">
         <meta property="og:title" content="{{ page.title }} | Exastro EPOCH {{ category }}">
-        {% if page.description %}<meta property="og:description" content="{{ page.description }}">{% endif %}
         <meta property="og:site_name" content="Exastro EPOCH {{ category }}">
         <meta property="og:image" content="{{ layout.root }}{{ layout.suiteURL }}/asset/img/epoch_image_{{ page.type }}.jpg">
         

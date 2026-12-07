@@ -8,6 +8,14 @@ homeURL: /docs
 <!doctype html>
 <html>
 <head>
+<meta name="robots" content="noindex">
+{% if page.lang == "ja" %}
+<meta name="description" content="このページは過去バージョンのアーカイブです。Exastroの最新バージョンはこちら: https://ita.exastro.org/">
+<meta property="og:description" content="このページは過去バージョンのアーカイブです。Exastroの最新バージョンはこちら: https://ita.exastro.org/">
+{% else %}
+<meta name="description" content="This page is an archive of a past version. The latest version of Exastro is available at https://ita.exastro.org/">
+<meta property="og:description" content="This page is an archive of a past version. The latest version of Exastro is available at https://ita.exastro.org/">
+{% endif %}
 <!-- Global site tag (gtag.js) - Google Analytics -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=UA-144561796-1"></script>
 <script>
@@ -53,13 +61,6 @@ homeURL: /docs
 
     <meta name="keywords" content="Exastro,Exastro Suite,OSS,Exastro {{ layout.suteTitle }},{{ layout.suteTitle }},{{ page.title }}">
     <meta name="thumbnail" content="{{ layout.root }}{{ layout.suiteURL }}/asset/img/asset/img/epoch_thumbnail.jpg">
-    {% if page.lang == "ja" %}
-    <meta name="description" content="Exastro EPOCHは、高速なアプリケーション開発・デプロイ環境を提供するためのフレームワークです。 コンテナベースのアプリケーション開発を支援するためのプロセス及び環境をセットで提供します。">
-    <meta property="og:description" content="Exastro EPOCHは、高速なアプリケーション開発・デプロイ環境を提供するためのフレームワークです。 コンテナベースのアプリケーション開発を支援するためのプロセス及び環境をセットで提供します。">
-    {% else %}
-    <meta name="description" content="Exastro EPOCH is a framework made to accelerate cloud native system development. It provides environments and processes able to support development for container based applications.">
-    <meta property="og:description" content="Exastro EPOCH is a framework made to accelerate cloud native system development. It provides environments and processes able to support development for container based applications.">
-    {% endif %}
     <link rel="image_src" href="{{ layout.root }}{{ layout.homeURL }}/asset/img/series_epoch.jpg">
     <meta property="og:type" content="{{ page.type }}">
     <meta property="og:url" content="{{ url }}">
